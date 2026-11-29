@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "xyvoraspider",
+    "username": "senpaispider",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "ultrasmp1230.aternos.me",
-    "port":20164,
+    "ip": "nightlight.playserver.pro",
+    "port":40602,
     "version": "",
     "try-creative": false
   },
